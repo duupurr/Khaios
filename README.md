@@ -1,0 +1,2 @@
+# Khaios
+PoW Currency
